@@ -141,8 +141,8 @@ Building my programming foundation.
 ## ✦ 04. MY PROJECTS
 
 ## Midterm Lab Tasks
-- [Labtask 1](https://github.com/kreveral/horsey/blob/main/Midterm%20Lab%20Task/Labtask%201.pdf)
-- [Labtask 2](https://github.com/kreveral/horsey/blob/main/Midterm%20Lab%20Task/Labtask%202.pdf)
+- **[Labtask 1] (BSIT_ARCEO_JOLO_LABTASK1 (1).pdf)
+- **[Labtask 2](https://github.com/kreveral/horsey/blob/main/Midterm%20Lab%20Task/Labtask%202.pdf)
 <table width="100%">
 <tr>
 <td>
